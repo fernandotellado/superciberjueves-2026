@@ -110,7 +110,7 @@ Y para entrar en la mayoría de las webs no hace falta romper ningún cifrado, p
 
 ## Herramientas gratuitas que salen en la charla
 
-- **[Vigilante](https://vigilante.works/es/):** plugin de seguridad gratuito, sin versión de pago, con integridad de archivos, cortafuegos, segundo factor y registro de actividad. Comprueba sus propios archivos contra los originales de WordPress.org cada día y después de cada actualización. Más información en [vigilante.works](https://vigilante.works/es/).
+- **[Vigilante](https://es.wordpress.org/plugins/vigilante/):** plugin de seguridad gratuito, sin versión de pago, con integridad de archivos, cortafuegos, segundo factor y registro de actividad. Comprueba sus propios archivos contra los originales de WordPress.org cada día y después de cada actualización. Más información en [vigilante.works](https://vigilante.works/es/).
 - **[Security Check](https://herramientas.ayudawp.com/security-check/):** ve tu web como la ve un bot, desde fuera y sin instalar nada, y te dice si con un plugin basta o si hace falta mirar por dentro.
 - **[Cerrar puertas con código](https://github.com/fernandotellado/meetup-coruna-2026):** XML-RPC, el editor de archivos, PHP en la carpeta de subidas y la lista de usuarios por la API, del repositorio de mi charla en el meetup de Coruña.
 
