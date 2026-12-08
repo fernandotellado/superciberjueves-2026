@@ -2,7 +2,7 @@
 
 Material de la ponencia de Fernando Tellado en el **SuperCiberJueves de EducaMadrid**, el 10 de diciembre de 2026 en Digitaliza Madrid.
 
-En la charla no hubo nada que leer en pantalla, así que todo lo que merecía la pena apuntar está aquí: las preguntas para quien lleva tu web, las señales de que algo va mal, cómo usar la IA para defenderte sin meter la pata y las fuentes de cada dato que se dijo. Las diapositivas están en [superciberjueves-2026-diapositivas.pdf](superciberjueves-2026-diapositivas.pdf).
+En la charla no hubo nada que leer en pantalla, así que todo lo que merecía la pena apuntar está aquí: lo que puedes hacer paso a paso, las preguntas para quien lleva tu web, las señales de que algo va mal, cómo usar la IA para defenderte sin meter la pata y las fuentes de cada dato que se dijo. Las diapositivas están en [superciberjueves-2026-diapositivas.pdf](superciberjueves-2026-diapositivas.pdf).
 
 ## Cuatro ideas para llevarte
 
@@ -10,6 +10,33 @@ En la charla no hubo nada que leer en pantalla, así que todo lo que merecía la
 - **Infórmate y fórmate en IA.** Infórmate donde se informa la gente que arregla esto (más abajo tienes dónde) y aprende a usar la IA, porque quien ataca ya lo ha hecho.
 - **Código abierto.** Lo que se ve se arregla. En WordPress los fallos se publican, se parchean y se explican a la vista. En lo cerrado te enteras de lo que el fabricante quiera contarte.
 - **Mantenimiento especializado.** Que tu web la lleve alguien que se entere de un fallo el mismo día y lo parchee en horas, que vigile los archivos, que tenga copias probadas y un plan para cuando pase algo.
+
+## ¿Y ahora qué hago?
+
+Lo que se contó en la charla, en tres pasos y en forma de lista para ir marcando.
+
+### 1. Que no te entren
+
+- [ ] Activa las actualizaciones automáticas del núcleo, los plugins y los temas, y comprueba que te llega el correo de WordPress cada vez que se actualiza. Si no llega nunca, algo falla, sean las actualizaciones o el propio correo.
+- [ ] Cambia los plugins abandonados o cerrados por otros, aunque sigan funcionando, y borra los que no uses, porque un plugin desactivado sigue en el servidor con su código y sus fallos.
+- [ ] Haz inventario de todas las webs de tu organización, también la de aquella jornada o la del proyecto que terminó, y actualiza o apaga las que no mira nadie.
+- [ ] Pon segundo factor en todas las cuentas con permisos de administración, y también en el correo con el que se recuperan las contraseñas, en el panel del alojamiento y en el del dominio.
+- [ ] Da a cada persona el permiso mínimo que necesita. Quien publica las noticias necesita ser editor, no administrador.
+- [ ] Activa un aviso cada vez que alguien pasa a ser administrador.
+- [ ] Revisa de vez en cuando quién tiene acceso y quita los usuarios de quien ya no está.
+
+### 2. Enterarte si entran
+
+- [ ] Pon una revisión de integridad que compare tus archivos con los originales de WordPress.org y te avise de lo que sobra o ha cambiado.
+- [ ] Haz que los avisos le lleguen a una persona que los lea, también en fin de semana.
+- [ ] Guarda los registros fuera del servidor y el tiempo suficiente para saber por dónde entraron si un día pasa algo.
+- [ ] Revisa la seguridad una vez al mes, empezando por las señales que tienes más abajo.
+
+### 3. Poder volver atrás
+
+- [ ] Haz copias fuera del servidor y con historial suficiente. Si la infección lleva tres semanas dentro y las copias guardan siete días, todas están infectadas.
+- [ ] Restaura una copia de verdad, en un entorno de pruebas, al menos una vez al año.
+- [ ] Escribe un plan de incidente, aunque sea de una página: quién decide, a quién se llama y quién notifica.
 
 ## Seis preguntas para quien lleva tu web
 
@@ -83,7 +110,7 @@ Y para entrar en la mayoría de las webs no hace falta romper ningún cifrado, p
 
 ## Herramientas gratuitas que salen en la charla
 
-- **[Vigilante](https://wordpress.org/plugins/vigilante/):** plugin de seguridad gratuito, sin versión de pago, con integridad de archivos, cortafuegos, segundo factor y registro de actividad. Comprueba sus propios archivos contra los originales de WordPress.org cada día y después de cada actualización. Más información en [vigilante.works](https://vigilante.works/es/).
+- **[Vigilante](https://vigilante.works/es/):** plugin de seguridad gratuito, sin versión de pago, con integridad de archivos, cortafuegos, segundo factor y registro de actividad. Comprueba sus propios archivos contra los originales de WordPress.org cada día y después de cada actualización. Más información en [vigilante.works](https://vigilante.works/es/).
 - **[Security Check](https://herramientas.ayudawp.com/security-check/):** ve tu web como la ve un bot, desde fuera y sin instalar nada, y te dice si con un plugin basta o si hace falta mirar por dentro.
 - **[Cerrar puertas con código](https://github.com/fernandotellado/meetup-coruna-2026):** XML-RPC, el editor de archivos, PHP en la carpeta de subidas y la lista de usuarios por la API, del repositorio de mi charla en el meetup de Coruña.
 
@@ -125,4 +152,4 @@ Y para entrar en la mayoría de las webs no hace falta romper ningún cifrado, p
 
 ## Quién soy
 
-Fernando Tellado. Escribo sobre WordPress en [ayudawp.com](https://ayudawp.com) desde 2007, mantengo webs y limpio las que hackean. También me encuentras en [YouTube](https://www.youtube.com/AyudaWordPressES) y en X como [@fernandot](https://x.com/fernandot).
+Fernando Tellado. Escribo sobre WordPress en [ayudawp.com](https://ayudawp.com) desde 2007, [mantengo webs](https://mantenimiento.ayudawp.com) y [limpio las que hackean](https://servicios.ayudawp.com). También me encuentras en [YouTube](https://www.youtube.com/AyudaWordPressES) y en Twitter como [@fernandot](https://x.com/fernandot).
